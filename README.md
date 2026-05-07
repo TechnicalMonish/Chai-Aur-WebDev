@@ -3,21 +3,6 @@
 <!-- ANIMATED HEADER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:818CF8,100:C084FC&height=220&section=header&text=ChaiCode%20WebDev%20Cohort&fontSize=45&fontColor=fff&animation=twinkling&fontAlignY=32&desc=🔥%20Full-Stack%20Web%20Mastery%20|%20Led%20by%20Hitesh%20Sir%20%26%20Piyush%20Sir&descSize=16&descAlignY=55&descColor=fff" width="100%" />
 
-<!-- ANIMATED SNAKE -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/technicalmonish/technicalmonish/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/technicalmonish/technicalmonish/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/technicalmonish/technicalmonish/output/github-snake.svg" width="100%" />
-</picture>
-
-<br/>
-
-<!-- TYPING ANIMATION -->
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=120&lines=🌐+Full-Stack+Web+Development+Journey;💻+HTML+→+CSS+→+JS+→+React+→+Node;⚡+From+Localhost+to+Production;☕+Fueled+by+Chai+%26+Code" alt="Typing SVG" /></a>
-
-<br/>
-
 <!-- ANIMATED BADGES -->
 
 <a href="https://chaicode.com"><img src="https://img.shields.io/badge/🏫_ChaiCode-WebDev%20Cohort-38BDF8?style=for-the-badge&labelColor=1a1a2e" /></a>&nbsp;
