@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- ANIMATED HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:818CF8,100:C084FC&height=220&section=header&text=ChaiCode%20WebDev%20Cohort&fontSize=45&fontColor=fff&animation=twinkling&fontAlignY=32&desc=🔥%20Full-Stack%20Web%20Mastery%20|%20Led%20by%20Hitesh%20Sir%20%26%20Piyush%20Sir&descSize=16&descAlignY=55&descColor=fff" width="100%" />
-
 <!-- ANIMATED BADGES -->
 
 <a href="https://chaicode.com"><img src="https://img.shields.io/badge/🏫_ChaiCode-WebDev%20Cohort-38BDF8?style=for-the-badge&labelColor=1a1a2e" /></a>&nbsp;
